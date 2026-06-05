@@ -1,0 +1,1 @@
+# 202431139_Nur-Alam-Fajar-Abdullah_Ketetanggaan_dan_Konvolusi
